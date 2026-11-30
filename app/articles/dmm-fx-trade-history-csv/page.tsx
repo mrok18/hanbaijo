@@ -26,6 +26,15 @@ export default function Page() {
 
     <div className="callout"><strong>先に結論</strong><ul><li>PCは「メニュー」→「取引照会」→「約定履歴」から検索します。</li><li>CSVは画面に表示されたページ分だけ出力されるため、複数ページならページごとに保存します。</li><li>申告用の年間集計は年間損益報告書、取引単位の確認はCSVという使い分けが安全です。</li></ul></div>
 
+    <nav aria-label="目的から選ぶ">
+      <p>目的から選ぶ</p>
+      <ul>
+        <li><a href="#pc-csv">PCでCSVを保存</a></li>
+        <li><a href="#smartphone-history">スマホで履歴を見る</a></li>
+        <li><a href="#annual-report">年間報告書と照合</a></li>
+      </ul>
+    </nav>
+
     <h2>3種類の帳票を役割で分ける</h2>
     <div className="data-panel"><div className="table-scroll"><table className="rates comparison-table"><thead><tr><th>資料</th><th>分かること</th><th>使いどころ</th></tr></thead><tbody>
       <tr><td className="ex-name">約定履歴CSV</td><td>約定日時、通貨ペア、売買、数量、約定レートなど</td><td>取引別の照合、月別集計、記録のバックアップ</td></tr>
@@ -34,16 +43,16 @@ export default function Page() {
     </tbody></table></div></div>
     <p>約定履歴には未約定の注文は含まれません。注文を出した記録を確認したい場合は注文履歴、入金・出金を確認したい場合は入出金履歴を別に保存します。</p>
 
-    <h2>PC版DMMFX PLUSでCSVを出力する手順</h2>
+    <h2 id="pc-csv">PC版DMMFX PLUSでCSVを出力する手順</h2>
     <ol><li>DMMFX PLUSを起動し、「メニュー」から「取引照会」→「約定履歴」を開く</li><li>通貨ペア、期間、売買区分、表示件数を設定して「検索」を押す</li><li>検索結果の内容と件数を確認し、「CSV出力」を押す</li><li>複数ページある場合は、ページ番号を切り替えて同じ操作を繰り返す</li><li>ファイル名に対象期間を付け、クラウドや外部媒体にもバックアップする</li></ol>
     <div className="fx-formula"><span>保存ファイル名の例</span><strong>DMMFX_約定履歴_2026-01-01_2026-03-31.csv</strong><small>期間・口座名・取得日を含めると、翌年の照合がしやすくなります。</small></div>
     <p>公式マニュアルでは、起点日から終点日までの検索期間を365日以内にする案内があります。1年分を保存するときも、年初から年末までを一度に指定できない場合は、複数回に分割して保存します。</p>
 
-    <h2>スマホアプリで約定履歴を確認する</h2>
+    <h2 id="smartphone-history">スマホアプリで約定履歴を確認する</h2>
     <ol><li>スマホアプリ「DMM FX」にログインする</li><li>画面左上のメニューから「履歴/照会」→「約定履歴」をタップする</li><li>期間や通貨ペアを指定して、取引内容を確認する</li></ol>
     <p>スマホでは画面上での照合を行い、詳細なCSV保存や大量データの整理はPC版で行うと管理しやすくなります。アプリの表示と年間報告書の合計が合わないときは、期間の境界時刻やスワップの扱いを確認します。</p>
 
-    <h2>期間損益と年間損益の集計を照合する</h2>
+    <h2 id="annual-report">期間損益と年間損益の集計を照合する</h2>
     <p>確定申告の対象期間は原則として1月1日から12月31日です。年間損益報告書の合計を基準にし、CSVの約定履歴や期間損益報告書を使って、月別・通貨ペア別の差異を探します。DMM FXの案内では、年間損益報告書は翌年1月の第1日曜日以降に取得できます。</p>
     <div className="data-panel"><div className="table-scroll"><table className="rates comparison-table"><thead><tr><th>照合順</th><th>確認する項目</th><th>差異が出る原因</th></tr></thead><tbody>
       <tr><td className="ex-name">1</td><td>年間損益報告書の対象年</td><td>年末年始の営業日・締め時刻</td></tr>
