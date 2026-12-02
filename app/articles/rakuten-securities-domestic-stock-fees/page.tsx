@@ -85,7 +85,10 @@ export default function Page() {
       <h1>楽天証券の日本株手数料<br />コースと実際の支払額を確認</h1>
       <p className="lede">楽天証券の日本株は、選択中の手数料コースと、約定後に実際にかかった金額を分けて確認します。「ゼロコース」なら現物・信用の取引手数料は約定代金にかかわらず0円ですが、SOR・Rクロスへの同意や、信用取引の金利など別費用は残ります。</p>
 
-      <div className="callout"><strong>先に結論</strong><p>注文前は「現在の手数料コース」と注文確認画面の概算額、約定後は「取引履歴（国内株式）」の詳細、正式な記録は取引報告書で確認します。0円コースでも、信用金利など売買手数料以外の費用は別です。</p></div>
+      <div className="callout"><strong>先に結論</strong><p>注文前は「現在の手数料コース」と注文確認画面の概算額、約定後は「取引履歴（国内株式）」の詳細、正式な記録は取引報告書で確認します。0円コースでも、信用金利など売買手数料以外の費用は別です。</p>
+        <p>例：制度信用の買建100万円を年2.80％で30日保有すると、100万円 × 2.80％ × 30日 ÷ 365 ≒ 2,301円。年率は2026年9月12日に公式情報で確認した例です。実際は適用金利や受渡日などで変わります。<a href="#sources">公式資料と確認日</a></p>
+        <p><a href="#actual-fees">実際にかかった費用の確認場所</a> ／ <a href="#holding-cost">信用取引の保有費用を確認</a></p>
+      </div>
 
       <nav className={styles.nextSteps} aria-label="手数料を確認した次のステップ">
         <h2>自分の取引では、いくらかかる？</h2>
@@ -120,7 +123,7 @@ export default function Page() {
         <tr key={value}><td className="num ex-name">{value}</td><td className="num"><strong>{fee}</strong></td></tr>
       ))}</tbody></table></div><p className="panel-note">売買手数料とは別に、建玉の種類と保有日数に応じた金利・貸株料などを確認します。</p></div>
 
-      <h2>信用取引は金利・貸株料まで含めて計算</h2>
+      <h2 id="holding-cost">信用取引は金利・貸株料まで含めて計算</h2>
       <p>ゼロコースで売買手数料が0円でも、建玉を保有すると買建には買方金利、売建には貸株料がかかります。制度信用の売建では、株券が不足した日に逆日歩が加わる場合があります。</p>
       <div className="data-panel"><div className="table-scroll" tabIndex={0} role="region" aria-label="信用取引の保有コスト"><table className="rates comparison-table"><thead><tr><th>信用取引の種類</th><th>通常の保有コスト</th><th>追加の確認点</th></tr></thead><tbody>{MARGIN_HOLDING_COSTS.map(([type, cost, note]) => (
         <tr key={type}><td className="ex-name">{type}</td><td><strong>{cost}</strong></td><td>{note}</td></tr>
@@ -164,7 +167,7 @@ export default function Page() {
       </ol>
       <p>公式案内では、営業日の16時までの変更は原則として翌営業日から適用されます。執行中の注文があると変更できず、当月に一度も取引がない場合に限り即日変更できるとされています。</p>
 
-      <h2>実際にかかった手数料を確認する3つの場所</h2>
+      <h2 id="actual-fees">実際にかかった手数料を確認する3つの場所</h2>
       <p>「ゼロコースを選んだか」と「今回の取引で実際にいくらかかったか」は確認場所が異なります。注文前の概算と約定後の確定情報を、次の順番で照合します。</p>
       <div className="data-panel"><div className="table-scroll" tabIndex={0} role="region" aria-label="手数料を確認する画面と書面"><table className="rates comparison-table"><thead><tr><th>確認する時点</th><th>画面・書面</th><th>確認できる内容</th></tr></thead><tbody>
         <tr><td className="ex-name">注文前</td><td>注文確認画面</td><td><strong>概算手数料（税込）</strong>、概算受渡代金、概算損益</td></tr>
