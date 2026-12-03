@@ -203,7 +203,6 @@ export default function FxPage() {
           <AffiliateOfferCard offer={AFFILIATE_OFFERS['systre-select-365']} />
           <AffiliateOfferCard offer={AFFILIATE_OFFERS['ablenet-vps']} />
           <AffiliateOfferCard offer={AFFILIATE_OFFERS['fpo-fx-guide']} />
-          <AffiliateOfferCard offer={AFFILIATE_OFFERS['monex-fxplus']} />
           <AffiliateOfferCard offer={AFFILIATE_OFFERS['hirose-fx-a8']} />
           <AffiliateOfferCard offer={AFFILIATE_OFFERS['hirose-fx-accesstrade']} />
         </div>

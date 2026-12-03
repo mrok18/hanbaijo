@@ -1,6 +1,4 @@
 import Link from 'next/link';
-import AffiliateOfferCard from '@/components/AffiliateOfferCard';
-import { AFFILIATE_OFFERS } from '@/lib/affiliates';
 
 export const metadata = {
   alternates: { canonical: '/articles/trading-cost-break-even-return' },
@@ -82,7 +80,6 @@ export default function Page() {
     <p><Link href="/articles/risk-reward-break-even-win-rate">リスクリワードと損益分岐勝率を見る →</Link></p>
     <p><Link href="/articles/stock-round-trip-cost">国内株の往復コストを見る →</Link></p>
     <p><Link href="/articles/fx-spread-cost">FXスプレッドを円換算する →</Link></p>
-    <section className="article-affiliate" aria-label="関連する広告"><AffiliateOfferCard offer={AFFILIATE_OFFERS['monex-fxplus']} /><p className="affiliate-disclosure">マネックス証券 FXPLUSへの広告リンクです。申込み成立時に当サイトが報酬を受け取る場合があります。掲載条件と取引コストの説明は分けています。</p></section>
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: FAQS.map((item) => ({ '@type': 'Question', name: item.question, acceptedAnswer: { '@type': 'Answer', text: item.answer } })) }) }} />
   </article>;
 }
