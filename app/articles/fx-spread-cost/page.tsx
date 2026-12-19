@@ -50,7 +50,7 @@ export default function Page() {
     headline: metadata.title,
     description: metadata.description,
     datePublished: '2026-09-07',
-    dateModified: '2026-09-16',
+    dateModified: '2026-12-16',
     mainEntityOfPage: 'https://hanbaijo.com/articles/fx-spread-cost',
     author: { '@type': 'Organization', name: '金融コストウォッチ' },
     publisher: { '@type': 'Organization', name: '金融コストウォッチ' },
@@ -140,10 +140,11 @@ export default function Page() {
       </p>
 
       <div className="callout">
-        <strong>自分の数量・回数で計算する</strong>
-        <p>取引数量、スプレッド、売買回数を入力すると、1回・月間・年間の負担を比較できます。</p>
+        <strong>入力例：0.2銭と0.3銭を年間で比べる</strong>
+        <p>年間コスト計算機で、比較A「0.2銭」、比較B「0.3銭」、取引数量「10,000通貨」、1日の往復回数「5回」、1カ月の取引日数「20日」、期間「12カ月」と入力すると、年間差は12,000円です。表示したスプレッドで全注文が約定する仮定の試算です。</p>
         <Link href="/tools/fx-spread-annual-cost-calculator">年間スプレッドコスト計算機を開く →</Link>
       </div>
+      <p>取引手数料が0円でも実質コストは0円とは限りません。スプレッドや時間帯を会社別に確認するには、<Link href="/articles/fx-fee-spread-total-cost-comparison">FX手数料とスプレッドの実質コスト比較を見る →</Link></p>
 
       <h2>よくある質問</h2>
       {faqs.map((faq) => (
