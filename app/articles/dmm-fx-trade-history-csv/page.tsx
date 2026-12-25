@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import IntroTaxCalculatorLink from './IntroTaxCalculatorLink';
 
 export const metadata = {
   alternates: { canonical: '/articles/dmm-fx-trade-history-csv' },
@@ -32,7 +33,7 @@ export default function Page() {
         <li><a href="#pc-csv">PCでCSVを保存</a></li>
         <li><a href="#smartphone-history">スマホで履歴を見る</a></li>
         <li><a href="#annual-report">年間報告書と照合</a></li>
-        <li><Link href="/tools/fx-tax-calculator">年間損益から税額の目安を計算</Link></li>
+        <li><IntroTaxCalculatorLink /></li>
       </ul>
     </nav>
 
