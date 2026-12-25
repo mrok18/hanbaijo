@@ -50,7 +50,7 @@ export default function Page() {
     headline: metadata.title,
     description: metadata.description,
     datePublished: '2026-09-07',
-    dateModified: '2026-12-16',
+    dateModified: '2026-12-19',
     mainEntityOfPage: 'https://hanbaijo.com/articles/fx-spread-cost',
     author: { '@type': 'Organization', name: '金融コストウォッチ' },
     publisher: { '@type': 'Organization', name: '金融コストウォッチ' },
@@ -71,6 +71,7 @@ export default function Page() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
       <p className="page-kicker">FX SPREAD CALCULATION</p>
       <h1>FX スプレッド 計算｜0.2銭は何円？<br />数量別のコストを確認</h1>
+      <p><small>更新日：<time dateTime="2026-12-19">2026年12月19日</time></small></p>
       <p className="lede">
         FXのスプレッド計算は、表示幅を円へ直して取引数量を掛けます。0.2銭は1通貨あたり0.002円で、
         1,000通貨なら2円、1万通貨なら20円、10万通貨なら200円になります。
