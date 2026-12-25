@@ -2,8 +2,8 @@ import Link from 'next/link';
 
 export const metadata = {
   alternates: { canonical: '/fx/usdjpy-spread-comparison' },
-  title: '米ドル円スプレッド10社比較｜1万通貨の公称コストと時間帯',
-  description: '国内FX10サービスの米ドル/円について、公称スプレッド、適用時間、時間外水準、数量条件を公式情報から比較し、1万通貨の円額へ換算します。',
+  title: 'FXスプレッド比較｜米ドル/円10社の公称値と時間帯',
+  description: '国内FX10社の米ドル/円公称スプレッドを、1万通貨あたりの円額、適用時間、時間外水準、数量条件で比較。実測値ではなく各社の公式公表値をまとめています。',
 };
 
 const PROVIDERS = [
@@ -65,8 +65,8 @@ export default function Page() {
       <header className="comparison-intro fx-spread-comparison-intro">
         <div>
           <p className="section-index">USD/JPY SPREAD / PUBLISHED DATA</p>
-          <h1>米ドル/円の<br /><em>スプレッド比較。</em></h1>
-          <p className="lede">10社の米ドル/円の公称スプレッドを、1万通貨の円額、適用時間、時間外水準、数量条件までそろえて比較しました。「原則固定」の数字だけで選ばないための一覧です。</p>
+          <h1>FXスプレッドを比較<br /><em>米ドル/円10社の公称値</em></h1>
+          <p className="lede">米ドル/円のFXスプレッドを、国内10社の公式公称値で比較します。1万通貨あたりの円額、適用時間、時間外水準、数量条件を並べ、「原則固定」の例外や商品ごとの条件も確認できます。</p>
         </div>
         <aside>
           <span>CHECKED</span><strong>2026-10-29</strong>
