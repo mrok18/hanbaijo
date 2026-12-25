@@ -8,8 +8,8 @@ import { AFFILIATE_OFFERS } from '@/lib/affiliates';
 
 export const revalidate = 60;
 export const metadata: Metadata = {
-  title: '暗号資産 スプレッド｜BTC/JPY販売所・取引所の実測比較',
-  description: '暗号資産のスプレッドをBTC/JPY公開APIで実測。販売所・取引所の買値と売値の差、100万円あたり片道コスト、約定時の注意点を同じ条件で比較します。',
+  title: '暗号資産のスプレッド比較と手数料の確認｜BTC/JPY',
+  description: '仮想通貨（暗号資産）のBTC/JPYスプレッドを公開APIで実測比較。売買手数料や約定時の条件は各社公式で別途確認してください。',
   alternates: { canonical: '/crypto' },
 };
 
@@ -28,8 +28,8 @@ export default async function CryptoPage() {
   return <div className="content-page">
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
     <p className="page-kicker">CRYPTO / LIVE DATA</p>
-    <h1>暗号資産 スプレッドを<br />同じ条件で見る</h1>
-    <p className="lede">BTC/JPYの公開APIから気配値を取得し、販売所と取引所の売買スプレッドを同じ計算方法で比較しています。広告掲載の有無と順位は分けて表示します。</p>
+    <h1>暗号資産のスプレッド比較と<br />手数料の確認</h1>
+    <p className="lede">暗号資産の取引コストを比較する際に、BTC/JPYの公開APIから取得した販売所と取引所のスプレッドを確認できます。売買手数料などは別途必要な場合があり、各社の公式案内を確認してください。広告掲載の有無と順位は分けて表示します。</p>
     <div className="callout"><strong>最終計測：{jst(snap.measuredAt)}</strong><p>取得成功 {live.length} / {snap.rows.length}件。失敗した値は補完せず、次回計測まで欠測として扱います。</p><p>片道コストは中値基準の概算で、取引金額 × スプレッド率 ÷ 2です。例えば100万円・1％なら約5,000円。実際の約定価格や別途手数料は含みません。<a href="#sources">データ・参照先</a></p></div>
     <section aria-labelledby="crypto-next-steps">
       <h2 id="crypto-next-steps">次に見るページ</h2>

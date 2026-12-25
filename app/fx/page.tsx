@@ -31,7 +31,7 @@ export default function FxPage() {
       <section className="fx-hero">
         <div>
           <p className="page-kicker">FX COST GUIDE</p>
-          <h1>FXの手数料とスプレッドを、<br /><em>円で確かめる。</em></h1>
+          <h1>FXのスプレッド・手数料を比較し、<br /><em>取引コストを円で確かめる。</em></h1>
           <p className="lede">
             広告のスプレッドだけでは、実際の負担は決まりません。取引数量、時間帯、約定、スワップまで分け、
             同じ条件で比べられる形に整理します。
