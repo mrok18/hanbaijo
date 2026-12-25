@@ -80,6 +80,9 @@ export default async function Home() {
             <HomeHeroNavigationLink className="button primary" target="markets">商品・会社を比較する</HomeHeroNavigationLink>
             <HomeHeroNavigationLink className="button secondary" target="tools">自分の条件で試算する</HomeHeroNavigationLink>
           </div>
+          <p>
+            <Link href="/articles/dmm-fx-trade-history-csv">年末のFX損益確認に。DMM FXの取引履歴と年間報告書の確認手順</Link>
+          </p>
           <p className="hero-proof">
             <span>公式値・実測値・試算値を区別</span><span>広告と順位を分離</span><span>無料の計算ツール</span>
           </p>
